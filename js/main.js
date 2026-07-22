@@ -1,0 +1,2 @@
+const menuButton=document.getElementById("mobileMenuButton"),mobileNav=document.getElementById("mobileNav");if(menuButton&&mobileNav){menuButton.addEventListener("click",()=>mobileNav.classList.toggle("open"));mobileNav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>mobileNav.classList.remove("open")))}const reveals=document.querySelectorAll(".reveal");if(reveals.length){const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("revealed");ob.unobserve(e.target)}}),{threshold:.1});reveals.forEach(e=>ob.observe(e))}
+
